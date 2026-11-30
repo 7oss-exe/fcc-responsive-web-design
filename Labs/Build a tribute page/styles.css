@@ -1,0 +1,10 @@
+#image{
+  max-width:100%;
+  max-height:60px;
+}
+
+img{
+  display:block;
+  height:auto;
+  margin:0 auto;
+}

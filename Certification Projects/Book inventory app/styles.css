@@ -1,0 +1,61 @@
+tr[class="read"]{
+  background-image:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8));
+}
+
+tr[class="to-read"]{
+  background-image:linear-gradient(green, red);
+}
+
+tr[class="in-progress"]{
+  background-image:linear-gradient(yellow, red);
+}
+
+span{
+  display:inline-block;
+}
+
+tr[class="to-read"] span[class="status"]{
+  border:5px dashed blue;
+  background-image: linear-gradient(white, black);
+}
+
+tr[class="read"] span[class="status"]{
+  border:5px dashed red;
+  background-image:linear-gradient(green, yellow);
+}
+
+tr[class="in-progress"] span[class="status"]{
+  border: 5px dashed green;
+  background-image: linear-gradient(pink, blue);
+}
+
+
+span[class="status"],
+span[class^="rate"]{
+ height:60px;
+ width:60px;
+ padding:20px 20px 20px 20px;
+}
+
+
+
+span[class^="rate"] > span {
+  border:10px;
+  border-radius:10px;
+  margin:30px;
+  height:10px;
+  width:10px;
+  background-color:red;
+}
+
+span[class~="one"] span:first-child{
+  background-image:linear-gradient(yellow, red);
+}
+
+span[class~="two"] span:nth-child(-n+2){
+  background-image:linear-gradient(pink, red);
+}
+
+span[class~="three"] span{
+  background-image:linear-gradient(blue, red);
+}
