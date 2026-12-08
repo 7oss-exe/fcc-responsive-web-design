@@ -1,0 +1,22 @@
+@media (min-width:200px){
+  img{
+    width:300px;
+    height:300px;
+  }
+}
+
+#navbar{
+  position:fixed;
+  top:10px;
+  z-index:-1;
+}
+
+#welcome-section{
+  height:100vh;
+
+  z-index:1;
+}
+
+/*NOT THE BEST WAY TO DO IT*/
+
+/*final lab to my journey in responsive web design i learned alot on here thanks for that awesome project freecodecamp i hope we all donate and support the efforts see you in JS*/
